@@ -1,0 +1,6 @@
+{
+  "name": "MindCare 9Q - ระบบแบบประเมินโรคซึมเศร้า 9Q",
+  "description": "เว็บแอปพลิเคชันประเมินสุขภาพจิตและคัดกรองโรคซึมเศร้า 9Q พร้อมระบบสมาชิก แปลผลอัตโนมัติ แดชบอร์ดสถิติ และเชื่อมต่อฐานข้อมูล Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

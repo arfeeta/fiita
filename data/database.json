@@ -1,0 +1,10 @@
+{
+  "members": [],
+  "assessments": [],
+  "sheetsConfig": {
+    "webhookUrl": null,
+    "lastSyncAt": null,
+    "lastSyncStatus": "idle",
+    "lastSyncMessage": null
+  }
+}
